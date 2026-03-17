@@ -1,0 +1,89 @@
+@keyframes shake {
+  0% {
+    transform: translate(1px, 1px) rotate(0deg);
+  }
+  10% {
+    transform: translate(-1px, -2px) rotate(-5deg);
+  }
+  20% {
+    transform: translate(-3px, 0) rotate(5deg);
+  }
+  30% {
+    transform: translate(3px, 2px) rotate(0deg);
+  }
+  40% {
+    transform: translate(1px, -1px) rotate(5deg);
+  }
+  50% {
+    transform: translate(-1px, 2px) rotate(-5deg);
+  }
+  60% {
+    transform: translate(-3px, 1px) rotate(0deg);
+  }
+  70% {
+    transform: translate(3px, 1px) rotate(-5deg);
+  }
+  80% {
+    transform: translate(-1px, -1px) rotate(5deg);
+  }
+  90% {
+    transform: translate(1px, 2px) rotate(0deg);
+  }
+  100% {
+    transform: translate(1px, -2px) rotate(-5deg);
+  }
+}
+
+.shaking {
+  animation: shake 0.3s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+}
+
+.btn-gold {
+  background: linear-gradient(to bottom, #fcd34d, #d97706);
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.3),
+    0 1px 3px rgba(0, 0, 0, 0.2),
+    inset 0 1px 1px rgba(255, 255, 255, 0.5);
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s, opacity 0.2s;
+}
+
+.btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.btn-gold:disabled {
+  filter: grayscale(0.5);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.fortune-paper {
+  background-color: #fef3c7;
+  background-image: url('data:image/svg+xml,%3Csvg width=\"100\" height=\"20\" viewBox=\"0 0 100 20\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cpath d=\"M21.184 20c.357-.13.72-.264 1.088-.402l1.768-.661C33.64 15.347 39.647 14 50 14c10.271 0 15.362 1.222 24.629 4.928.955.383 1.869.74 2.75 1.072h6.225c-2.51-.73-5.139-1.691-8.233-2.928C65.888 13.278 60.562 12 50 12c-10.626 0-16.855 1.397-26.66 5.063l-1.767.662c-2.475.923-4.66 1.674-6.724 2.275h6.335zm0-20C13.258 2.892 8.077 4 0 4V2c5.744 0 9.951-.574 14.85-2h6.334zM42.184 20c-1.125-.339-2.228-.684-3.321-1.028C30.687 16.425 25.104 15 15 15c-10.165 0-15.688 1.488-24.321 4.954l-1.745.698C-12.875 21.365-15.666 22.3-18.72 23h6.225c2.618-.813 5.37-1.751 8.358-2.924C4.305 16.634 9.172 15.426 15 15.426c5.807 0 10.638 1.154 18.995 4.417l1.769.691c2.812 1.1 5.437 2.067 8.163 2.909l-1.743-.443zM82.184 20c-1.125-.339-2.228-.684-3.321-1.028C70.687 16.425 65.104 15 55 15c-10.165 0-15.688 1.488-24.321 4.954l-1.745.698C27.125 21.365 24.334 22.3 21.28 23h6.225c2.618-.813 5.37-1.751 8.358-2.924C44.305 16.634 49.172 15.426 55 15.426c5.807 0 10.638 1.154 18.995 4.417l1.769.691c2.812 1.1 5.437 2.067 8.163 2.909l-1.743-.443z\" fill=\"%23f59e0b\" fill-opacity=\"0.1\" fill-rule=\"evenodd\"/%3E%3C/svg%3E');
+  border: 2px solid #d97706;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  min-width: min(90vw, 20rem);
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 0.1em;
+}
+
+.falling-stick {
+  transform: translateY(0) rotate(0deg);
+  opacity: 1;
+  transition: transform 0.4s ease-in, opacity 0.4s ease-in;
+}
+
+.falling-stick--rise {
+  transform: translateY(-80px) rotate(15deg);
+}
+
+.falling-stick--fall {
+  transform: translateY(200px) rotate(45deg);
+  opacity: 0;
+}
